@@ -21,7 +21,7 @@ public class SubjectDao {
 		Session session = null;
 		Subject subject = null;
 		try {
-			session = factory.openSession();
+			session = factory.openSession();  
 			subject = session.get(Subject.class, subjectId);
 		} catch (Exception e) {
 			e.printStackTrace();
